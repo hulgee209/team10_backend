@@ -16,7 +16,7 @@ const MAP_POINT_LIMIT = 500;
 
 type SearchInput = SearchFiltersDto & Partial<ListingQueryDto>;
 
-/** Use cases: Үнэ, байршлаар шүүж хайх · Газрын зураг дээр зар харах. ACTIVE listings only. */
+/** Use cases: Үнэ, байршлаар шүүж хайх · Газрын зураг дээр зарлал харах. ACTIVE listings only. */
 @Injectable()
 export class ListingSearchService {
   constructor(private readonly prisma: PrismaService) {}

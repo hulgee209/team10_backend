@@ -11,7 +11,7 @@ import { listingDetailInclude, toListingDetail } from './listing.selects';
 
 type CompareItem = ReturnType<typeof toListingDetail>;
 
-/** Use case: Зар харьцуулах. Stateless: the client keeps the list of ids. */
+/** Use case: Зарлал харьцуулах. Stateless: the client keeps the list of ids. */
 @Injectable()
 export class ListingCompareService {
   constructor(private readonly prisma: PrismaService) {}

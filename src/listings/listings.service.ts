@@ -28,7 +28,7 @@ import {
   toListingDetail,
 } from './listing.selects';
 
-/** Use cases: Зар нийтлэх · Зар засварлах · Зар устгах / идэвхгүй болгох. */
+/** Use cases: Зарлал нийтлэх · Зарлал засварлах · Зарлал устгах / идэвхгүй болгох. */
 @Injectable()
 export class ListingsService {
   constructor(

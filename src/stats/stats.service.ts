@@ -24,7 +24,7 @@ interface DistrictStatsRow {
   maxPricePerSqm: bigint | null;
 }
 
-/** Use case: Дүүргийн үнийн статистик (ACTIVE зарын м² үнэ). */
+/** Use case: Дүүргийн үнийн статистик (ACTIVE зарлалын м² үнэ). */
 @Injectable()
 export class StatsService {
   private readonly cache = new Map<

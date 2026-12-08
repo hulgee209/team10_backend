@@ -39,7 +39,7 @@ type RequestRow = Prisma.RentalRequestGetPayload<{
 }>;
 
 /** Shown to renters whose request was closed because someone else got the place. */
-const TAKEN_REASON = 'Зар өөр хүнд түрээслэгдсэн';
+const TAKEN_REASON = 'Зарлал өөр хүнд түрээслэгдсэн';
 
 /** Use cases: Түрээсийн хүсэлт илгээх · Хүсэлт зөвшөөрөх / татгалзах. */
 @Injectable()
@@ -79,7 +79,7 @@ export class RentalRequestsService {
             userId: listing.ownerId,
             type: NotificationType.NEW_RENTAL_REQUEST,
             title: 'Шинэ түрээсийн хүсэлт',
-            body: `${request.renter.fullName} таны "${listing.title}" зарт хүсэлт илгээлээ.`,
+            body: `${request.renter.fullName} таны "${listing.title}" зарлалд хүсэлт илгээлээ.`,
             data: { listingId, requestId: request.id },
           },
           tx,
@@ -312,7 +312,7 @@ function approvedNotice(
     userId: renterId,
     type: NotificationType.RENTAL_REQUEST_APPROVED,
     title: 'Түрээсийн хүсэлт зөвшөөрөгдлөө',
-    body: `"${listing.title}" зарын эзэмшигч таны хүсэлтийг зөвшөөрлөө.`,
+    body: `"${listing.title}" зарлалын эзэмшигч таны хүсэлтийг зөвшөөрлөө.`,
     data: { listingId: listing.id, requestId },
   };
 }
@@ -328,7 +328,7 @@ function rejectedNotice(
     userId: renterId,
     type: NotificationType.RENTAL_REQUEST_REJECTED,
     title: 'Түрээсийн хүсэлт татгалзагдлаа',
-    body: `"${listing.title}" зарын эзэмшигч таны хүсэлтийг татгалзлаа.${why}`,
+    body: `"${listing.title}" зарлалын эзэмшигч таны хүсэлтийг татгалзлаа.${why}`,
     data: { listingId: listing.id, requestId },
   };
 }
